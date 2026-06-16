@@ -35,14 +35,6 @@ CasaShop/
 
 ---
 
-⚙️ Como Executar
-Baixe os arquivos do projeto.
-Abra o arquivo index.html em qualquer navegador.
-Cadastre produtos no LocalStorage ou através de um painel administrativo.
-Navegue pela loja e realize compras simuladas.
-
----
-
 💾 Dados Salvos
 
 O sistema utiliza o LocalStorage para armazenar:
@@ -56,7 +48,7 @@ O site se adapta automaticamente para:
 Celulares
 Tablets
 Computadores
-👨‍💻 Autor
+
 
 Projeto desenvolvido para fins de estudo e prática de desenvolvimento web.
 
